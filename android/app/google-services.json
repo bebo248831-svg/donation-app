@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "771114911420",
+    "project_id": "donationn-app",
+    "storage_bucket": "donationn-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771114911420:android:4aebeed47fd99900a9f2b9",
+        "android_client_info": {
+          "package_name": "com.donationapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcD1IJgiNgkJw35bPEoBgu2IjGIF0gxZw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
