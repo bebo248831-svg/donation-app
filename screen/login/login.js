@@ -36,11 +36,16 @@ const Login = ({ navigation }) => {
           email: user.data.email,
           uid: user.data.uid,
           isLoggedIn: true, // مهم جداً ليبقى المستخدم مسجل دخول
+          role:user.data.role,
         })
       );
   
       // الانتقال لصفحة Home
-      navigation.replace("Home");
+      if (user.data.role === 'admin') {
+        navigation.replace('AdminDashboard');
+      } else {
+        navigation.replace('Home');
+      }
     } else {
       setError(user.error || "Login failed");
     }
